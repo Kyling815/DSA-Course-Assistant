@@ -1,0 +1,30 @@
+{"id": "q01", "question": "Giải thích sự khác nhau giữa độ phức tạp thời gian O(1), O(log n), O(n), O(n log n). Cho ví dụ thuật toán cho mỗi loại."}
+{"id": "q02", "question": "Vì sao recursion có thể gây stack overflow? Nêu 2 cách để tránh hoặc giảm rủi ro."}
+{"id": "q03", "question": "Mô tả cách hoạt động của binary search và điều kiện áp dụng. Độ phức tạp thời gian của nó là gì?"}
+{"id": "q04", "question": "So sánh linear search và binary search: khi nào linear search lại hợp lý hơn?"}
+{"id": "q05", "question": "Hash table hoạt động như thế nào? Collisions là gì và có những cách xử lý nào?"}
+{"id": "q06", "question": "So sánh separate chaining và open addressing trong hash table (ưu/nhược)."}
+{"id": "q07", "question": "Hash function tốt cần những tính chất gì? Vì sao modulo division thường dùng?"}
+{"id": "q08", "question": "Giải thích hiện tượng clustering trong open addressing và ảnh hưởng của nó."}
+{"id": "q09", "question": "Định nghĩa amortized analysis. Cho ví dụ: dynamic array push_back."}
+{"id": "q10", "question": "Mô tả cấu trúc BST và các thao tác search/insert/delete có độ phức tạp ra sao trong trường hợp tốt/xấu."}
+{"id": "q11", "question": "Vì sao BST có thể bị lệch (degenerate)? Nêu cách khắc phục bằng cây cân bằng."}
+{"id": "q12", "question": "Giải thích rotation trong AVL/Red-Black tree dùng để làm gì (không cần chi tiết proof)."}
+{"id": "q13", "question": "Splay tree là gì và tại sao nói nó có amortized O(log n)?"}
+{"id": "q14", "question": "Trình bày 3 bước chính của thao tác splay (zig, zig-zig, zig-zag) và ý nghĩa."}
+{"id": "q15", "question": "So sánh Splay tree và AVL/Red-Black tree theo góc nhìn workload truy cập lặp lại."}
+{"id": "q16", "question": "Giải thích quicksort: pivot, partition. Trường hợp xấu nhất xảy ra khi nào?"}
+{"id": "q17", "question": "So sánh mergesort và quicksort (ổn định, bộ nhớ, trung bình/xấu nhất)."}
+{"id": "q18", "question": "Heap là gì? Heapify và heapsort có độ phức tạp như thế nào?"}
+{"id": "q19", "question": "Định nghĩa graph, directed/undirected, weighted/unweighted. Cho ví dụ ứng dụng."}
+{"id": "q20", "question": "So sánh BFS và DFS: dữ liệu cấu trúc dùng, khi nào dùng cái nào?"}
+{"id": "q21", "question": "Dijkstra giải quyết bài toán gì? Điều kiện về trọng số cạnh?"}
+{"id": "q22", "question": "Dynamic programming khác gì greedy? Nêu tiêu chí nhận biết bài toán DP."}
+{"id": "q23", "question": "Giải thích memoization vs tabulation. Khi nào chọn cái nào?"}
+{"id": "q24", "question": "Big-O, Big-Theta, Big-Omega khác nhau thế nào?"}
+{"id": "q25", "question": "Giải thích recursion tree method để phân tích time complexity (ý tưởng chính)."}
+{"id": "q26", "question": "Giải thích master theorem (ý nghĩa của 3 trường hợp). Cho ví dụ ngắn."}
+{"id": "q27", "question": "Interval search là gì? Cho một ví dụ về bài toán interval query."}
+{"id": "q28", "question": "Tại sao hashing phù hợp cho membership test nhưng không phù hợp cho range query?"}
+{"id": "q29", "question": "Nêu các lỗi thường gặp khi cài đặt hashing (load factor, rehash, resize)."}
+{"id": "q30", "question": "Cho một quy trình thiết kế RAG cho trợ lý môn DSA: từ chunking → embedding → retrieval → generation → evaluation."}

@@ -1,0 +1,52 @@
+{
+  "query": "What is the difference between DFS and BFS?",
+  "k": 5,
+  "results": [
+    {
+      "rank": 1,
+      "score": 0.1462578922510147,
+      "faiss_id": 193,
+      "doc_id": "5.1 Tree_concept",
+      "source_file": "5.1 Tree_concept.pdf",
+      "page": 9,
+      "text": "Tree concepts Basic Tree Concepts Binary Trees Expression Trees Binary Search Trees Tree concepts.9 Basic Tree Concepts a b c d Branch ad e f g h i Branch di Level 0 Level 1 Level 2 • Parents: a, b, d • Children: b, c, d, e, f, g, h, i • Leaves: c, e, f, g, h, i • Internal nodes: b, d • Siblings: {b, c, d}, {e, f}, {g, h, i} • Height = 3"
+    },
+    {
+      "rank": 2,
+      "score": 0.14470571279525757,
+      "faiss_id": 253,
+      "doc_id": "7. Graph",
+      "source_file": "7. Graph.pdf",
+      "page": 2,
+      "text": "Chapter 11 - Graph • A path is a sequence of distinct vertices, each adjacent to the next. • A cycle is a path containing at least three vertices such that the last vertex on the path is adjacent to the first. • A graph is called connected if there is a path from any vertex to any other vertex. • A free tree is defined as a connected undirected graph with no cycles."
+    },
+    {
+      "rank": 3,
+      "score": 0.13853663206100464,
+      "faiss_id": 252,
+      "doc_id": "7. Graph",
+      "source_file": "7. Graph.pdf",
+      "page": 1,
+      "text": "Chapter 11 - Graph • A Graph G consists of a set V, whose members are called the vertices of G, together with a set E of pairs of distinct vertices from V. • The pairs in E are called the edges of G. • If the pairs are unordered, G is called an undirected graph or a graph. Otherwise, G is called a directed graph or a digraph. • Two vertices in an undirected graph are called adjacent if there is an edge from the first to the second."
+    },
+    {
+      "rank": 4,
+      "score": 0.13269904255867004,
+      "faiss_id": 6,
+      "doc_id": "1. Introduction_in_recursion_and_complexity_of_algorithms",
+      "source_file": "1. Introduction_in_recursion_and_complexity_of_algorithms.pdf",
+      "page": 9,
+      "text": "Basic concepts on DSA DSA: Basic concepts Some concepts on data Algorithm Pseudocode Recursion Recursion and the basic components of recursive algorithms Properties of recursion Designing recursive algorithms Recursion and backtracking Recursion implementation in C/C++ Complexity of Algorithms Algorithm Efficiency Asymptotic Analysis Problems and common complexities P and NP Problems Basic concepts on DSA.9 Data structure What is a data structure? 1 A combination of elements in which each is either a data type or another data structure 2 A set of associations or relationships (structure) that holds the data together Example An array is a number of elements of the same type in a specific order."
+    },
+    {
+      "rank": 5,
+      "score": 0.1283409297466278,
+      "faiss_id": 4,
+      "doc_id": "1. Introduction_in_recursion_and_complexity_of_algorithms",
+      "source_file": "1. Introduction_in_recursion_and_complexity_of_algorithms.pdf",
+      "page": 7,
+      "text": "Basic concepts on DSA DSA: Basic concepts Some concepts on data Algorithm Pseudocode Recursion Recursion and the basic components of recursive algorithms Properties of recursion Designing recursive algorithms Recursion and backtracking Recursion implementation in C/C++ Complexity of Algorithms Algorithm Efficiency Asymptotic Analysis Problems and common complexities P and NP Problems Basic concepts on DSA.7 What is Data? Data Data is information that has been translated into a form that is more convenient to calculate, analyze. Example • Numbers, words, measurements, observations or descriptions of things. • Qualitative data: descriptive information, • Quantitative data: numerical information (numbers). • Discrete data can only take certain values (like whole numbers) • Continuous data can take any value (within a range)"
+    }
+  ],
+  "context": "[1] 5.1 Tree_concept.pdf (page 9) score=0.1463\nTree concepts Basic Tree Concepts Binary Trees Expression Trees Binary Search Trees Tree concepts.9 Basic Tree Concepts a b c d Branch ad e f g h i Branch di Level 0 Level 1 Level 2 • Parents: a, b, d • Children: b, c, d, e, f, g, h, i • Leaves: c, e, f, g, h, i • Internal nodes: b, d • Siblings: {b, c, d}, {e, f}, {g, h, i} • Height = 3\n\n[2] 7. Graph.pdf (page 2) score=0.1447\nChapter 11 - Graph • A path is a sequence of distinct vertices, each adjacent to the next. • A cycle is a path containing at least three vertices such that the last vertex on the path is adjacent to the first. • A graph is called connected if there is a path from any vertex to any other vertex. • A free tree is defined as a connected undirected graph with no cycles.\n\n[3] 7. Graph.pdf (page 1) score=0.1385\nChapter 11 - Graph • A Graph G consists of a set V, whose members are called the vertices of G, together with a set E of pairs of distinct vertices from V. • The pairs in E are called the edges of G. • If the pairs are unordered, G is called an undirected graph or a graph. Otherwise, G is called a directed graph or a digraph. • Two vertices in an undirected graph are called adjacent if there is an edge from the first to the second.\n\n[4] 1. Introduction_in_recursion_and_complexity_of_algorithms.pdf (page 9) score=0.1327\nBasic concepts on DSA DSA: Basic concepts Some concepts on data Algorithm Pseudocode Recursion Recursion and the basic components of recursive algorithms Properties of recursion Designing recursive algorithms Recursion and backtracking Recursion implementation in C/C++ Complexity of Algorithms Algorithm Efficiency Asymptotic Analysis Problems and common complexities P and NP Problems Basic concepts on DSA.9 Data structure What is a data structure? 1 A combination of elements in which each is either a data type or another data structure 2 A set of associations or relationships (structure) that holds the data together Example An array is a number of elements of the same type in a specific order.\n\n[5] 1. Introduction_in_recursion_and_complexity_of_algorithms.pdf (page 7) score=0.1283\nBasic concepts on DSA DSA: Basic concepts Some concepts on data Algorithm Pseudocode Recursion Recursion and the basic components of recursive algorithms Properties of recursion Designing recursive algorithms Recursion and backtracking Recursion implementation in C/C++ Complexity of Algorithms Algorithm Efficiency Asymptotic Analysis Problems and common complexities P and NP Problems Basic concepts on DSA.7 What is Data? Data Data is information that has been translated into a form that is more convenient to calculate, analyze. Example • Numbers, words, measurements, observations or descriptions of things. • Qualitative data: descriptive information, • Quantitative data: numerical information (numbers). • Discrete data can only take certain values (like whole numbers) • Continuous data can take any value (within a range)\n"
+}
